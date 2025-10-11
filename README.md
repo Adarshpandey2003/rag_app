@@ -330,7 +330,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - GitHub: [@Adarshpandey2003](https://github.com/Adarshpandey2003)
 - LinkedIn: [Connect with me](https://linkedin.com/in/your-profile)
-- Email: your.email@example.com
+- Email: adarshpandey.200304@gmail.com
 
 ## 🗺️ Roadmap
 
